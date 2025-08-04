@@ -1,0 +1,36 @@
+# Travel Equipment Recommendation System (TRSS) Dependencies
+# Deep Learning-Based Travel Equipment Recommendation System
+
+# Core Web Framework
+fastapi
+uvicorn[standard]
+
+# Database
+mysql-connector-python
+
+# Data Processing
+pandas
+numpy
+
+# Machine Learning & Deep Learning
+torch
+torchvision
+scikit-learn
+
+# API and Validation
+pydantic
+
+# HTTP Client for backend communication
+aiohttp
+
+# Utilities
+python-multipart
+python-dotenv
+requests
+
+# Development and Testing 
+pytest
+pytest-asyncio
+
+# Logging and Monitoring
+structlog

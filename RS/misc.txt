@@ -1,0 +1,7 @@
+db.createUser(
+  {
+    user: "traveluser",
+    pwd: "xjlfixwl8823XXI",
+    roles: [ { role: "readWrite", db: "travel-app" } ]
+  }
+)
